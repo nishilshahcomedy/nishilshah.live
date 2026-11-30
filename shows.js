@@ -51,4 +51,5 @@ window.SHOWS = [
   { date: "2026-10-25", venue: "Nishil Shah + Friends", city: "Brooklyn, NY", url: "/on-oct-25", mine: true, featured: true },
   { date: "2026-11-24", venue: "St. Marks Comedy Club (Gong Show)", city: "New York, NY" },
   { date: "2026-12-01", venue: "St. Marks Comedy Club (Gong Show)", city: "New York, NY" },
+  { date: "2026-12-09", venue: "Kubo", city: "Brooklyn, NY", url: "https://www.eventbrite.com/e/stand-up-comedy-show-at-kubo-tickets-2005476327682?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&aff=ebdsshcopyurl" },
 ];
