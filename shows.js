@@ -52,6 +52,7 @@ window.SHOWS = [
   { date: "2026-11-24", venue: "St. Marks Comedy Club (Gong Show)", city: "New York, NY" },
   { date: "2026-12-01", venue: "St. Marks Comedy Club (Gong Show)", city: "New York, NY" },
   { date: "2026-12-09", venue: "Kubo", city: "Brooklyn, NY", url: "https://www.eventbrite.com/e/stand-up-comedy-show-at-kubo-tickets-2005476327682?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&aff=ebdsshcopyurl" },
+  { date: "2026-12-11", venue: "Wild East Brewing Co.", city: "Brooklyn, NY", url: "https://www.eventbrite.com/e/very-good-comedy-at-wild-east-brewing-dec-11-tickets-2005575433109" },
   { date: "2026-12-13", venue: "Local NY", city: "Queens, NY" },
   { date: "2026-12-13", venue: "One-and-One", city: "New York, NY" },
 ];
