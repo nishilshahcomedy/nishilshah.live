@@ -50,7 +50,7 @@ window.SHOWS = [
   { date: "2026-10-15", venue: "Flop House Comedy Club", city: "New York, NY", url: "https://flophousecomedy.com/d2a2a158-e9fa-4b6e-af68-a8bd9b57a375/event/910e4ea3-0ca2-44f4-b2ef-1a2025b3fee2" },
   { date: "2026-10-25", venue: "Nishil Shah + Friends", city: "Brooklyn, NY", url: "/on-oct-25", mine: true, featured: true },
   { date: "2026-11-24", venue: "St. Marks Comedy Club (Gong Show)", city: "New York, NY" },
-  { date: "2026-12-01", venue: "St. Marks Comedy Club (Gong Show)", city: "New York, NY" },
+  { date: "2026-12-08", venue: "St. Marks Comedy Club (Gong Show)", city: "New York, NY" },
   { date: "2026-12-09", venue: "Kubo", city: "Brooklyn, NY", url: "https://www.eventbrite.com/e/stand-up-comedy-show-at-kubo-tickets-2005476327682?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&aff=ebdsshcopyurl" },
   { date: "2026-12-11", venue: "Wild East Brewing Co.", city: "Brooklyn, NY", url: "https://www.eventbrite.com/e/very-good-comedy-at-wild-east-brewing-dec-11-tickets-2005575433109" },
   { date: "2026-12-13", venue: "Local NY", city: "Queens, NY" },
