@@ -5,9 +5,9 @@
   noindex'd. Anyone with the exact URL can still open it once pushed.
 
   BEFORE LAUNCH (announce day), fill every [TODO]:
-    • flyer.png in this folder (1080x1350, 4:5) — the <img> + og:image point at it
-    • venue + address line, price line, doors line
-    • ticket URL on the Get Tickets link
+    • flyer.png in this folder (1080x1350, 4:5) — the <img> + og:image point at it.
+      PLACEHOLDER: currently a copy of the Oct 25 flyer (wrong date/lineup) — replace it.
+    • price line + the price hook in both descriptions
     • lineup in the flyer alt text
     • meta description + og:description
     • delete the noindex <meta> below
@@ -28,11 +28,11 @@
     <link rel="icon" href="../favicon.png" type="image/png" />
 
     <title>Nishil Shah + Friends</title>
-    <meta name="description" content="Nishil Shah + Friends — live stand-up at [TODO Venue], [TODO Borough]. Sunday, January 31. [TODO price hook]." />
+    <meta name="description" content="Nishil Shah + Friends — live stand-up at Flop House Comedy Club, Brooklyn. Sunday, January 31. [TODO price hook]." />
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Nishil Shah + Friends" />
-    <meta property="og:description" content="Live stand-up at [TODO Venue], [TODO Borough] — Sunday, January 31. [TODO price hook]." />
+    <meta property="og:description" content="Live stand-up at Flop House Comedy Club, Brooklyn — Sunday, January 31. [TODO price hook]." />
     <meta property="og:image" content="https://nishilshah.live/on-jan-31/flyer.png" />
     <meta name="twitter:card" content="summary_large_image" />
 
@@ -51,31 +51,30 @@
         <img
           class="event-poster"
           src="flyer.png"
-          alt="Nishil Shah + Friends — live stand-up, [TODO time] Sunday January 31 2027 at [TODO Venue]. Featuring [TODO Comic], [TODO Comic], [TODO Comic]. Hosted by [TODO Host]."
+          alt="Nishil Shah + Friends — live stand-up, 7:30PM Sunday January 31 2027 at Flop House Comedy Club. Featuring [TODO Comic], [TODO Comic], [TODO Comic]. Hosted by [TODO Host]."
         />
       </div>
 
       <!-- RIGHT on laptop, BELOW on mobile. -->
       <div class="event-info">
         <h1 class="event-title">Nishil Shah + Friends</h1>
-        <p class="event-details">Sun, Jan 31 · [TODO Venue] ([TODO Street Address], [TODO Borough])</p>
+        <p class="event-details">Sun, Jan 31 · Flop House (362 Grand St, Brooklyn)</p>
         <p class="event-price">[TODO limited $X tix · $Y after]</p>
 
-        <!-- Flop House checkout defaults to a monthly pass. Keep this note if
-             the venue is Flop House again; delete the whole <p> otherwise. -->
+        <!-- Flop House checkout defaults to a monthly pass. -->
         <p class="event-blurb event-note">
           Heads up: At checkout, select <strong>&ldquo;Just tonight&rsquo;s show&rdquo;</strong> (it defaults to a monthly pass).
         </p>
         <!-- Both states live here; CSS shows one based on data-sold-out. -->
         <a
           class="event-tickets event-tickets--live"
-          href="[TODO TICKET URL]"
+          href="https://flophousecomedy.com/d4746cdc-a0b5-45ce-b897-afcb896b1851/event/eb35ed6a-f2cd-409e-94ad-234679d1aa2e"
           target="_blank"
           rel="noopener"
           >Get Tickets</a
         >
         <span class="event-tickets event-tickets--soldout" aria-disabled="true">Sold out</span>
-        <p class="event-doors">[TODO Doors 7:30 · Show 8PM]</p>
+        <p class="event-doors">Doors 7 · Show 7:30PM</p>
 
         <!-- On mobile this group pins to the bottom as a card (see event.css). -->
         <div class="event-signup-card">
