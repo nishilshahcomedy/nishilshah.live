@@ -54,4 +54,6 @@ window.SHOWS = [
   { date: "2026-12-11", venue: "Wild East Brewing Co.", city: "Brooklyn, NY", url: "https://www.eventbrite.com/e/very-good-comedy-at-wild-east-brewing-dec-11-tickets-2005575433109" },
   { date: "2026-12-13", venue: "Local NY", city: "Queens, NY" },
   { date: "2026-12-13", venue: "One-and-One", city: "New York, NY" },
+  { date: "2027-01-26", venue: "Ten Degrees Bar", city: "New York, NY", url: "https://www.eventbrite.com/e/big-wave-comedy-show-new-york-citys-best-intimate-stand-up-comedy-show-tickets-567396166207" },
+  { date: "2027-01-31", venue: "Nishil Shah + Friends", city: "Brooklyn, NY", url: "/on-jan-31", mine: true, featured: true, hidden: true },
 ];

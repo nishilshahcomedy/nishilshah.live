@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<!--
+  SHOW PAGE — nishilshah.live/on-jan-31  (Nishil Shah + Friends #2)
+  STAGED: not linked from the home page (hidden: true in /shows.js) and
+  noindex'd. Anyone with the exact URL can still open it once pushed.
+
+  BEFORE LAUNCH (announce day), fill every [TODO]:
+    • flyer.png in this folder (1080x1350, 4:5) — the <img> + og:image point at it
+    • venue + address line, price line, doors line
+    • ticket URL on the Get Tickets link
+    • lineup in the flyer alt text
+    • meta description + og:description
+    • delete the noindex <meta> below
+    • in /shows.js: remove hidden: true from the Jan 31 entry
+
+  Styles are in /event.css and signup logic in /event.js (shared by all show
+  pages). Only edit this page's CONTENT + the OG tags below.
+
+  No "← All Shows" link and no "Nishil Shah Presents" kicker — on purpose.
+  Page is locked to one viewport height — keep copy short so it never scrolls.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- STAGED: remove this line on announce day. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+
+    <title>Nishil Shah + Friends</title>
+    <meta name="description" content="Nishil Shah + Friends — live stand-up at [TODO Venue], [TODO Borough]. Sunday, January 31. [TODO price hook]." />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nishil Shah + Friends" />
+    <meta property="og:description" content="Live stand-up at [TODO Venue], [TODO Borough] — Sunday, January 31. [TODO price hook]." />
+    <meta property="og:image" content="https://nishilshah.live/on-jan-31/flyer.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="../theme.css" />
+    <link rel="stylesheet" href="../event.css" />
+  </head>
+
+  <!-- WHEN IT SELLS OUT: add data-sold-out="true" to <body>. See the SOLD OUT
+       STATE block in /event.css for what it flips. -->
+  <body>
+    <main class="event">
+      <!-- LEFT on laptop, TOP on mobile. -->
+      <div class="event-flyer">
+        <!-- Alt text carries the lineup: names only live on the flyer, so this
+             is the sole text copy for screen readers and search. -->
+        <img
+          class="event-poster"
+          src="flyer.png"
+          alt="Nishil Shah + Friends — live stand-up, [TODO time] Sunday January 31 2027 at [TODO Venue]. Featuring [TODO Comic], [TODO Comic], [TODO Comic]. Hosted by [TODO Host]."
+        />
+      </div>
+
+      <!-- RIGHT on laptop, BELOW on mobile. -->
+      <div class="event-info">
+        <h1 class="event-title">Nishil Shah + Friends</h1>
+        <p class="event-details">Sun, Jan 31 · [TODO Venue] ([TODO Street Address], [TODO Borough])</p>
+        <p class="event-price">[TODO limited $X tix · $Y after]</p>
+
+        <!-- Flop House checkout defaults to a monthly pass. Keep this note if
+             the venue is Flop House again; delete the whole <p> otherwise. -->
+        <p class="event-blurb event-note">
+          Heads up: At checkout, select <strong>&ldquo;Just tonight&rsquo;s show&rdquo;</strong> (it defaults to a monthly pass).
+        </p>
+        <!-- Both states live here; CSS shows one based on data-sold-out. -->
+        <a
+          class="event-tickets event-tickets--live"
+          href="[TODO TICKET URL]"
+          target="_blank"
+          rel="noopener"
+          >Get Tickets</a
+        >
+        <span class="event-tickets event-tickets--soldout" aria-disabled="true">Sold out</span>
+        <p class="event-doors">[TODO Doors 7:30 · Show 8PM]</p>
+
+        <!-- On mobile this group pins to the bottom as a card (see event.css). -->
+        <div class="event-signup-card">
+          <p class="event-signup-prompt event-signup-prompt--live">Can't make it? Sign up for the next one <svg class="event-signup-arrow" width="16" height="16" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><polygon points="283.7,298.7 283.7,0 198.3,0 198.3,298.7 70.3,298.7 241,512 411.7,298.7" /></svg></p>
+          <p class="event-signup-prompt event-signup-prompt--soldout">I'll let you know about the next one first! <svg class="event-signup-arrow" width="16" height="16" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><polygon points="283.7,298.7 283.7,0 198.3,0 198.3,298.7 70.3,298.7 241,512 411.7,298.7" /></svg></p>
+
+          <!-- Posts to Kit (form 9759877) via /event.js. -->
+          <form class="event-signup" action="https://app.kit.com/forms/9759877/subscriptions" method="post">
+            <input type="email" name="email_address" placeholder="you@email.com" required />
+            <input type="hidden" name="fields[source]" value="on-jan-31" />
+            <button type="submit">Notify me</button>
+          </form>
+          <p class="event-signup-done" hidden>Thanks for signing up!</p>
+        </div>
+      </div>
+    </main>
+
+    <script src="../event.js"></script>
+    <script defer src="../analytics.js"></script>
+  </body>
+</html>
