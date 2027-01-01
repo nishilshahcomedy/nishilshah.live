@@ -64,5 +64,5 @@ window.SHOWS = [
   { date: "2027-01-20", venue: "Comic Strip Live", city: "New York, NY" },
   { date: "2027-01-23", venue: "Nook", city: "Brooklyn, NY", url: "https://www.eventbrite.com/e/the-night-shift-comedy-show-tickets-1623467999489" },
   { date: "2027-01-26", venue: "Ten Degrees Bar", city: "New York, NY", url: "https://www.eventbrite.com/e/big-wave-comedy-show-new-york-citys-best-intimate-stand-up-comedy-show-tickets-567396166207" },
-  { date: "2027-01-31", venue: "Nishil Shah + Friends", city: "Brooklyn, NY", url: "/on-jan-31", mine: true, featured: true, hidden: true },
+  { date: "2027-01-31", venue: "Nishil Shah + Friends", city: "Brooklyn, NY", url: "/on-jan-31", mine: true, featured: true },
 ];
