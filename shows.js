@@ -9,6 +9,10 @@
 //           an accent border, and a "View Show" label. Point url at its own
 //           landing page, e.g. url: "/oct25" (copy the show-template folder).
 //    note — optional hover label for a non-ticketed card (e.g. door cover).
+//    hidden — true keeps the show off the public list (still counts; visible
+//           with ?preview). For staged shows and unadvertised guest spots.
+//    memo — your own note (e.g. the show's name). Never rendered, but this file
+//           is public, so anyone viewing source can read it — nothing sensitive.
 //  Example self-produced show:
 //    { date: "2026-10-25", venue: "Nishil Presents: The Show", city: "New York, NY", url: "/oct25", mine: true },
 // ============================================================
@@ -54,6 +58,8 @@ window.SHOWS = [
   { date: "2026-12-11", venue: "Wild East Brewing Co.", city: "Brooklyn, NY", url: "https://www.eventbrite.com/e/very-good-comedy-at-wild-east-brewing-dec-11-tickets-2005575433109" },
   { date: "2026-12-13", venue: "Local NY", city: "Queens, NY" },
   { date: "2026-12-13", venue: "One-and-One", city: "New York, NY", url: "https://gofund.me/f7158cfa9" },
+  // Unadvertised guest spot — hidden so it counts toward totals but isn't shown publicly.
+  { date: "2026-12-16", venue: "Mai House Studio", city: "Brooklyn, NY", url: "https://www.zeffy.com/en-US/ticketing/a-very-desi-filipino-vietnamese-and-cantonese-christmas", hidden: true, memo: "A Very Desi Filipino Vietnamese & Cantonese Christmas" },
   { date: "2027-01-16", venue: "Bill's Supper Club", city: "New York, NY" },
   { date: "2027-01-20", venue: "Comic Strip Live", city: "New York, NY" },
   { date: "2027-01-23", venue: "Nook", city: "Brooklyn, NY", url: "https://www.eventbrite.com/e/the-night-shift-comedy-show-tickets-1623467999489" },
